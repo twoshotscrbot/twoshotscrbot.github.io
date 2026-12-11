@@ -6,59 +6,100 @@
 <title>Privacy Policy · Crescent Poster</title>
 <style>
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #1f2328; background: #fff; margin: 0; }
-  main { max-width: 680px; margin: 0 auto; padding: 24px 18px 48px; }
+  main { max-width: 700px; margin: 0 auto; padding: 24px 18px 48px; }
   h1 { font-size: 1.8rem; margin: 0 0 4px; }
   .eff { color: #57606a; margin: 0 0 20px; }
   h2 { font-size: 1.15rem; margin-top: 28px; }
   a { color: #0969da; }
+  .ph { background: #fff8c5; padding: 0 4px; border-radius: 3px; }
+  nav a { margin-right: 14px; }
 </style>
 </head>
 <body>
 <main>
-  <p><a href="./">&larr; Crescent Poster home</a></p>
+  <nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
   <h1>Privacy Policy</h1>
-  <p class="eff">Crescent Poster by Crescent Labs<br>Effective date: 10 December 2026</p>
+  <p class="eff">Crescent Poster, by Crescent Labs<br>
+  Effective date: 11 December 2026</p>
 
-  <p>Crescent Poster is a private tool that Crescent Labs uses to upload its own
-  short videos to its own YouTube channels. This policy explains how the app
-  accesses, uses, stores and shares Google user data.</p>
+  <p>Crescent Poster ("the app") is a private tool that Crescent Labs uses to upload its own short videos to its
+  own YouTube channels. This policy explains what Google user data the app accesses, how it uses, stores and
+  shares that data, and how to remove access. You must agree to this policy before you authorize the app.</p>
 
-  <h2>Google data we access</h2>
-  <p>Crescent Poster requests only these YouTube scopes:</p>
+  <h2>1. The app uses YouTube API Services</h2>
+  <p>Crescent Poster uses YouTube API Services (the YouTube Data API). By using the app you agree to be bound by the
+  <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of your data is
+  described in the <a href="https://www.google.com/policies/privacy">Google Privacy Policy</a>
+  (http://www.google.com/policies/privacy).</p>
+
+  <h2>2. What Google user data the app accesses</h2>
+  <p>When the owner of a Crescent Labs YouTube channel signs in with Google, the app requests only these scopes:</p>
   <ul>
-    <li><code>youtube.upload</code>: to upload videos to the YouTube channel the user authorizes.</li>
-    <li><code>youtube.readonly</code>: to read the authorized channel's own video list and check upload status.</li>
+    <li><code>youtube.upload</code>: to upload a video, with its title, description and privacy setting, to the authorized channel.</li>
+    <li><code>youtube.readonly</code>: to read the authorized channel's ID and name (to confirm it is the right channel before an upload)
+    and that channel's own list of videos and their processing status (to confirm an upload finished and to avoid duplicates).</li>
   </ul>
-  <p>The app is used only to post Crescent Labs' own content.</p>
+  <p>The app does not request your Google password, and it does not access email, contacts, files, comments,
+  messages, viewing history or any Google service other than the YouTube data above.</p>
 
-  <h2>How we store data</h2>
-  <p>The app stores the OAuth tokens it receives only on the operator's own
-  computer. They are not stored on any Crescent Labs server.</p>
-
-  <h2>Sharing and use of data</h2>
+  <h2>3. How the app uses that data</h2>
   <ul>
-    <li>We do not sell, share or transfer Google user data to anyone.</li>
-    <li>We do not use Google user data for advertising.</li>
-    <li>We use Google user data only to upload Crescent Labs' own videos and to check their upload status.</li>
+    <li>Only to upload Crescent Labs' own videos to the channel you authorized and to check that those uploads succeeded.</li>
+    <li>Not for advertising, profiling, analytics about viewers, credit or lending decisions, or training AI or machine-learning models.</li>
+    <li>People at Crescent Labs see only what is needed to run an upload (for example the channel name and the new video's link and status).</li>
   </ul>
 
-  <h2>Revoking access</h2>
-  <p>You can revoke Crescent Poster's access at any time at
-  <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.
-  Revoking access stops the app from using the YouTube account.</p>
+  <h2>4. What the app stores, and where</h2>
+  <ul>
+    <li><strong>OAuth tokens:</strong> stored only on the Crescent Labs operator's own computer, in that computer's protected system keychain.
+    They are not stored on any web server and are used only to perform the actions described above.</li>
+    <li><strong>Upload records:</strong> a local log on the same computer records each upload made by the app (time, channel, and the new video's ID and link).</li>
+  </ul>
+  <p>The app does not place cookies or similar tracking technology on your device or browser, and it does not let
+  third parties collect information from your device. This website itself uses no cookies, analytics or ads.</p>
 
-  <h2>Data deletion</h2>
-  <p>To ask for deletion of data the app holds, email
-  <a href="mailto:twoshotscr@gmail.com">twoshotscr@gmail.com</a>.</p>
+  <h2>5. How long the app keeps data</h2>
+  <ul>
+    <li>OAuth tokens are kept only while the app is authorized and are deleted when access is revoked.</li>
+    <li>Upload records (video id, title, time) are kept as a posting log until deleted on request.
+    No other YouTube API data is stored.</li>
+    <li>If you revoke access, the app deletes the data it stored under that authorization as soon as possible and within 7 days.</li>
+  </ul>
 
-  <h2>Google API Services User Data Policy</h2>
-  <p>Crescent Poster's use and transfer to any other app of information received
-  from Google APIs will adhere to the
+  <h2>6. Sharing</h2>
+  <p>Crescent Labs does not sell, rent, share or transfer Google user data to anyone. Data is disclosed only if the law
+  requires it. The app does not allow third parties to serve content or advertisements.</p>
+
+  <h2>7. Removing access and deleting data</h2>
+  <ul>
+    <li>You can revoke the app's access at any time on the Google security settings page:
+    <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.
+    This is in addition to the app's own deletion procedure below.</li>
+    <li>To ask Crescent Labs to delete data the app has stored about your channel, email
+    <a href="mailto:twoshotscr@gmail.com">twoshotscr@gmail.com</a>. We delete it as soon as possible and within 7 days.</li>
+    <li>Deleting data stored by Crescent Poster does not delete anything stored by YouTube. To delete videos or other data on YouTube,
+    use YouTube or YouTube Studio.</li>
+  </ul>
+
+  <h2>8. Google API Services User Data Policy</h2>
+  <p>Crescent Poster's use and transfer to any other app of information received from Google APIs will adhere to the
   <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
   including the Limited Use requirements.</p>
 
-  <h2>Contact</h2>
-  <p>Email: <a href="mailto:twoshotscr@gmail.com">twoshotscr@gmail.com</a></p>
+  <h2>9. Security</h2>
+  <p>Tokens are kept in the operating system's encrypted keychain on a single operator computer and are never sent to anyone
+  other than Google.</p>
+
+  <h2>10. Children</h2>
+  <p>The app is an internal business tool. It is not directed to children and is not used to collect data from children.</p>
+
+  <h2>11. Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date. If the app starts using
+  Google user data in a new way, it will ask for your agreement again before doing so.</p>
+
+  <h2>12. Contact</h2>
+  <p>Questions or complaints about this policy or the app's privacy practices:<br>
+  Crescent Labs · Email: <a href="mailto:twoshotscr@gmail.com">twoshotscr@gmail.com</a></p>
 </main>
 </body>
 </html>
